@@ -1,0 +1,720 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tous les symboles mathématiques en LaTeX" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+    <title>Tous les symboles mathématiques en LaTeX — Courses</title>
+    <link rel="stylesheet" href="../../assets/vendor/fonts/outfit.css" />
+    <link rel="stylesheet" href="../../assets/css/bootstrap-icons.css" />
+    <link rel="stylesheet" href="../../assets/css/content.css" />
+    <link rel="stylesheet" href="../../assets/css/app.css" />
+    <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css" />
+    <script defer src="../../assets/vendor/katex/katex.min.js"></script>
+    <script defer src="../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+    <script defer src="../../assets/js/katex-macros.js"></script>
+    <script defer src="../../assets/js/page.js"></script>
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="../../index.html" class="brand">
+          <span class="brand__mark"><i class="bi bi-mortarboard-fill"></i></span>
+          <span>Courses<span class="brand__tag">Cours &amp; articles</span></span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="../../index.html" class="nav__link">Accueil</a>
+          <a href="../../cours/index.html" class="nav__link">Cours</a>
+          <a href="../../articles/index.html" class="nav__link is-active">Articles</a>
+        </nav>
+        <div class="topbar__tools">
+          <button type="button" class="icon-btn mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav">
+        <div class="container">
+          <div style="margin-top: 0.75rem">
+            <a href="../../index.html" class="nav__link">Accueil</a>
+            <a href="../../cours/index.html" class="nav__link">Cours</a>
+            <a href="../../articles/index.html" class="nav__link is-active">Articles</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="container page">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a><i class="bi bi-chevron-right" style="font-size: 0.65rem"></i><a href="../../articles/index.html">Articles</a><i class="bi bi-chevron-right" style="font-size: 0.65rem"></i><span aria-current="page">Tous les symboles mathématiques en LaTeX</span></nav>
+
+      <header class="lesson-hero">
+        <div class="lesson-hero__kicker">
+          <span class="pill pill--success">Publié</span>
+          <span class="pill"><i class="bi bi-clock"></i> 12 min de lecture</span>
+          <span class="tag"><i class="bi bi-tag"></i> latex</span><span class="tag"><i class="bi bi-tag"></i> symboles</span><span class="tag"><i class="bi bi-tag"></i> mémoire</span>
+        </div>
+        <h1>Tous les symboles mathématiques en LaTeX</h1>
+        <div class="lesson-hero__foot">
+          <span class="author"><span>Par <strong>mohamed</strong></span></span>
+          <span class="meta"><i class="bi bi-calendar3"></i> Mis à jour le 23/10/2026</span>
+        </div>
+      </header>
+
+      <div class="stack" style="gap: 1.25rem; margin-top: 1.25rem">
+        <article class="reading-card">
+          <div class="prose content-area lesson-body"><section class="course-intro">
+  <p><strong>Aide-mémoire LaTeX.</strong> Tous les symboles utilisés dans les cours, avec leur commande et leur rendu. La première colonne montre le résultat, la deuxième donne exactement ce qu'il faut recopier.</p>
+  <p>Les mathématiques s'écrivent entre <code>$…$</code> en ligne ou <code>$$…$$</code> en bloc. Exemple : <code>$\frac{a}{b}$</code> s'affiche $\frac{a}{b}$.</p>
+  <ul>
+    <li><a href="#grec-minuscules">Lettres grecques minuscules</a></li>
+    <li><a href="#grec-majuscules">Lettres grecques majuscules</a></li>
+    <li><a href="#operateurs">Opérateurs binaires</a></li>
+    <li><a href="#relations">Relations et comparaisons</a></li>
+    <li><a href="#fleches">Flèches</a></li>
+    <li><a href="#fleches-annotees">Flèches annotées</a></li>
+    <li><a href="#logique">Logique et ensembles</a></li>
+    <li><a href="#analyse">Analyse, limites et intégrales</a></li>
+    <li><a href="#geometrie">Géométrie</a></li>
+    <li><a href="#accents">Accents et décorations</a></li>
+    <li><a href="#delimiteurs">Délimiteurs, fractions et racines</a></li>
+    <li><a href="#grands-operateurs">Grands opérateurs</a></li>
+    <li><a href="#fonctions">Fonctions et opérateurs nommés</a></li>
+    <li><a href="#divers">Symboles divers et mise en forme</a></li>
+  </ul>
+</section>
+
+<section class="course-section" id="grec-minuscules">
+  <h2>Lettres grecques minuscules</h2>
+  <p>Les variantes (epsilon, theta, pi, rho, sigma, phi) servent quand il faut distinguer deux formes d'une même lettre.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\alpha$</td><td><code>\alpha</code></td><td>alpha</td></tr>
+      <tr><td>$\beta$</td><td><code>\beta</code></td><td>bêta</td></tr>
+      <tr><td>$\gamma$</td><td><code>\gamma</code></td><td>gamma</td></tr>
+      <tr><td>$\delta$</td><td><code>\delta</code></td><td>delta</td></tr>
+      <tr><td>$\epsilon$</td><td><code>\epsilon</code></td><td>epsilon</td></tr>
+      <tr><td>$\varepsilon$</td><td><code>\varepsilon</code></td><td>epsilon variante</td></tr>
+      <tr><td>$\zeta$</td><td><code>\zeta</code></td><td>zêta</td></tr>
+      <tr><td>$\eta$</td><td><code>\eta</code></td><td>êta</td></tr>
+      <tr><td>$\theta$</td><td><code>\theta</code></td><td>thêta</td></tr>
+      <tr><td>$\vartheta$</td><td><code>\vartheta</code></td><td>thêta variante</td></tr>
+      <tr><td>$\iota$</td><td><code>\iota</code></td><td>iota</td></tr>
+      <tr><td>$\kappa$</td><td><code>\kappa</code></td><td>kappa</td></tr>
+      <tr><td>$\lambda$</td><td><code>\lambda</code></td><td>lambda</td></tr>
+      <tr><td>$\mu$</td><td><code>\mu</code></td><td>mu</td></tr>
+      <tr><td>$\nu$</td><td><code>\nu</code></td><td>nu</td></tr>
+      <tr><td>$\xi$</td><td><code>\xi</code></td><td>xi</td></tr>
+      <tr><td>$\omicron$</td><td><code>\omicron</code></td><td>omicron</td></tr>
+      <tr><td>$\pi$</td><td><code>\pi</code></td><td>pi</td></tr>
+      <tr><td>$\varpi$</td><td><code>\varpi</code></td><td>pi variante</td></tr>
+      <tr><td>$\rho$</td><td><code>\rho</code></td><td>rhô</td></tr>
+      <tr><td>$\varrho$</td><td><code>\varrho</code></td><td>rhô variante</td></tr>
+      <tr><td>$\sigma$</td><td><code>\sigma</code></td><td>sigma</td></tr>
+      <tr><td>$\varsigma$</td><td><code>\varsigma</code></td><td>sigma final</td></tr>
+      <tr><td>$\tau$</td><td><code>\tau</code></td><td>tau</td></tr>
+      <tr><td>$\upsilon$</td><td><code>\upsilon</code></td><td>upsilon</td></tr>
+      <tr><td>$\phi$</td><td><code>\phi</code></td><td>phi</td></tr>
+      <tr><td>$\varphi$</td><td><code>\varphi</code></td><td>phi variante</td></tr>
+      <tr><td>$\chi$</td><td><code>\chi</code></td><td>chi</td></tr>
+      <tr><td>$\psi$</td><td><code>\psi</code></td><td>psi</td></tr>
+      <tr><td>$\omega$</td><td><code>\omega</code></td><td>oméga</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="grec-majuscules">
+  <h2>Lettres grecques majuscules</h2>
+  <p>Les majuscules grecques s'écrivent avec une initiale majuscule après la barre oblique.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\Gamma$</td><td><code>\Gamma</code></td><td>Gamma</td></tr>
+      <tr><td>$\Delta$</td><td><code>\Delta</code></td><td>Delta</td></tr>
+      <tr><td>$\Theta$</td><td><code>\Theta</code></td><td>Thêta</td></tr>
+      <tr><td>$\Lambda$</td><td><code>\Lambda</code></td><td>Lambda</td></tr>
+      <tr><td>$\Xi$</td><td><code>\Xi</code></td><td>Xi</td></tr>
+      <tr><td>$\Pi$</td><td><code>\Pi</code></td><td>Pi</td></tr>
+      <tr><td>$\Sigma$</td><td><code>\Sigma</code></td><td>Sigma</td></tr>
+      <tr><td>$\Upsilon$</td><td><code>\Upsilon</code></td><td>Upsilon</td></tr>
+      <tr><td>$\Phi$</td><td><code>\Phi</code></td><td>Phi</td></tr>
+      <tr><td>$\Psi$</td><td><code>\Psi</code></td><td>Psi</td></tr>
+      <tr><td>$\Omega$</td><td><code>\Omega</code></td><td>Oméga</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="operateurs">
+  <h2>Opérateurs binaires</h2>
+  <p>Opérations entre deux éléments. Les symboles cerclés servent surtout en algèbre et en logique.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\pm$</td><td><code>\pm</code></td><td>plus ou moins</td></tr>
+      <tr><td>$\mp$</td><td><code>\mp</code></td><td>moins ou plus</td></tr>
+      <tr><td>$\times$</td><td><code>\times</code></td><td>fois</td></tr>
+      <tr><td>$\div$</td><td><code>\div</code></td><td>divisé par</td></tr>
+      <tr><td>$\cdot$</td><td><code>\cdot</code></td><td>point de multiplication</td></tr>
+      <tr><td>$\ast$</td><td><code>\ast</code></td><td>astérisque</td></tr>
+      <tr><td>$\star$</td><td><code>\star</code></td><td>étoile</td></tr>
+      <tr><td>$\circ$</td><td><code>\circ</code></td><td>rond (composition)</td></tr>
+      <tr><td>$\bullet$</td><td><code>\bullet</code></td><td>puce</td></tr>
+      <tr><td>$\oplus$</td><td><code>\oplus</code></td><td>somme directe</td></tr>
+      <tr><td>$\ominus$</td><td><code>\ominus</code></td><td>différence cerclée</td></tr>
+      <tr><td>$\otimes$</td><td><code>\otimes</code></td><td>produit tensoriel</td></tr>
+      <tr><td>$\oslash$</td><td><code>\oslash</code></td><td>division cerclée</td></tr>
+      <tr><td>$\odot$</td><td><code>\odot</code></td><td>produit cerclé</td></tr>
+      <tr><td>$\bigcirc$</td><td><code>\bigcirc</code></td><td>grand cercle</td></tr>
+      <tr><td>$\dagger$</td><td><code>\dagger</code></td><td>obèle</td></tr>
+      <tr><td>$\ddagger$</td><td><code>\ddagger</code></td><td>double obèle</td></tr>
+      <tr><td>$\cap$</td><td><code>\cap</code></td><td>intersection</td></tr>
+      <tr><td>$\cup$</td><td><code>\cup</code></td><td>réunion</td></tr>
+      <tr><td>$\sqcap$</td><td><code>\sqcap</code></td><td>intersection carrée</td></tr>
+      <tr><td>$\sqcup$</td><td><code>\sqcup</code></td><td>réunion carrée</td></tr>
+      <tr><td>$\vee$</td><td><code>\vee</code></td><td>ou logique</td></tr>
+      <tr><td>$\wedge$</td><td><code>\wedge</code></td><td>et logique</td></tr>
+      <tr><td>$\setminus$</td><td><code>\setminus</code></td><td>privé de</td></tr>
+      <tr><td>$\wr$</td><td><code>\wr</code></td><td>produit couronne</td></tr>
+      <tr><td>$\diamond$</td><td><code>\diamond</code></td><td>losange</td></tr>
+      <tr><td>$\bigtriangleup$</td><td><code>\bigtriangleup</code></td><td>grand triangle haut</td></tr>
+      <tr><td>$\bigtriangledown$</td><td><code>\bigtriangledown</code></td><td>grand triangle bas</td></tr>
+      <tr><td>$\triangleleft$</td><td><code>\triangleleft</code></td><td>triangle gauche</td></tr>
+      <tr><td>$\triangleright$</td><td><code>\triangleright</code></td><td>triangle droit</td></tr>
+      <tr><td>$\uplus$</td><td><code>\uplus</code></td><td>union multiset</td></tr>
+      <tr><td>$\boxplus$</td><td><code>\boxplus</code></td><td>plus encadré</td></tr>
+      <tr><td>$\boxminus$</td><td><code>\boxminus</code></td><td>moins encadré</td></tr>
+      <tr><td>$\boxtimes$</td><td><code>\boxtimes</code></td><td>fois encadré</td></tr>
+      <tr><td>$\boxdot$</td><td><code>\boxdot</code></td><td>point encadré</td></tr>
+      <tr><td>$\circledast$</td><td><code>\circledast</code></td><td>astérisque cerclé</td></tr>
+      <tr><td>$\circledcirc$</td><td><code>\circledcirc</code></td><td>rond cerclé</td></tr>
+      <tr><td>$\intercal$</td><td><code>\intercal</code></td><td>intercalaire</td></tr>
+      <tr><td>$\amalg$</td><td><code>\amalg</code></td><td>amalgame</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="relations">
+  <h2>Relations et comparaisons</h2>
+  <p>Égalités, inégalités et inclusions. Une barre oblique signifie presque toujours « pas » (\n…).</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\leq$</td><td><code>\leq</code></td><td>inférieur ou égal</td></tr>
+      <tr><td>$\le$</td><td><code>\le</code></td><td>inférieur ou égal (variante)</td></tr>
+      <tr><td>$\geq$</td><td><code>\geq</code></td><td>supérieur ou égal</td></tr>
+      <tr><td>$\ge$</td><td><code>\ge</code></td><td>supérieur ou égal (variante)</td></tr>
+      <tr><td>$\neq$</td><td><code>\neq</code></td><td>différent</td></tr>
+      <tr><td>$\ne$</td><td><code>\ne</code></td><td>différent (variante)</td></tr>
+      <tr><td>$\equiv$</td><td><code>\equiv</code></td><td>congru</td></tr>
+      <tr><td>$\approx$</td><td><code>\approx</code></td><td>approximativement égal</td></tr>
+      <tr><td>$\sim$</td><td><code>\sim</code></td><td>semblable</td></tr>
+      <tr><td>$\simeq$</td><td><code>\simeq</code></td><td>semblable à l'égal</td></tr>
+      <tr><td>$\cong$</td><td><code>\cong</code></td><td>congruent</td></tr>
+      <tr><td>$\propto$</td><td><code>\propto</code></td><td>proportionnel</td></tr>
+      <tr><td>$\prec$</td><td><code>\prec</code></td><td>précède</td></tr>
+      <tr><td>$\succ$</td><td><code>\succ</code></td><td>suit</td></tr>
+      <tr><td>$\preceq$</td><td><code>\preceq</code></td><td>précède ou égal</td></tr>
+      <tr><td>$\succeq$</td><td><code>\succeq</code></td><td>suit ou égal</td></tr>
+      <tr><td>$\ll$</td><td><code>\ll</code></td><td>très inférieur</td></tr>
+      <tr><td>$\gg$</td><td><code>\gg</code></td><td>très supérieur</td></tr>
+      <tr><td>$\subset$</td><td><code>\subset</code></td><td>inclus dans</td></tr>
+      <tr><td>$\supset$</td><td><code>\supset</code></td><td>contient</td></tr>
+      <tr><td>$\subseteq$</td><td><code>\subseteq</code></td><td>inclus ou égal</td></tr>
+      <tr><td>$\supseteq$</td><td><code>\supseteq</code></td><td>contient ou égal</td></tr>
+      <tr><td>$\sqsubset$</td><td><code>\sqsubset</code></td><td>inclus carré</td></tr>
+      <tr><td>$\sqsupset$</td><td><code>\sqsupset</code></td><td>contient carré</td></tr>
+      <tr><td>$\sqsubseteq$</td><td><code>\sqsubseteq</code></td><td>inclus carré ou égal</td></tr>
+      <tr><td>$\sqsupseteq$</td><td><code>\sqsupseteq</code></td><td>contient carré ou égal</td></tr>
+      <tr><td>$\in$</td><td><code>\in</code></td><td>appartient</td></tr>
+      <tr><td>$\ni$</td><td><code>\ni</code></td><td>contient (élément)</td></tr>
+      <tr><td>$\notin$</td><td><code>\notin</code></td><td>n'appartient pas</td></tr>
+      <tr><td>$\perp$</td><td><code>\perp</code></td><td>perpendiculaire</td></tr>
+      <tr><td>$\parallel$</td><td><code>\parallel</code></td><td>parallèle</td></tr>
+      <tr><td>$\mid$</td><td><code>\mid</code></td><td>tel que</td></tr>
+      <tr><td>$\nmid$</td><td><code>\nmid</code></td><td>ne divise pas</td></tr>
+      <tr><td>$\nparallel$</td><td><code>\nparallel</code></td><td>non parallèle</td></tr>
+      <tr><td>$\vdash$</td><td><code>\vdash</code></td><td>démontre</td></tr>
+      <tr><td>$\dashv$</td><td><code>\dashv</code></td><td>inverse de démontre</td></tr>
+      <tr><td>$\models$</td><td><code>\models</code></td><td>modèle de</td></tr>
+      <tr><td>$\smile$</td><td><code>\smile</code></td><td>sourire</td></tr>
+      <tr><td>$\frown$</td><td><code>\frown</code></td><td>froncement</td></tr>
+      <tr><td>$\asymp$</td><td><code>\asymp</code></td><td>asymptotiquement égal</td></tr>
+      <tr><td>$\doteq$</td><td><code>\doteq</code></td><td>égal par définition (point)</td></tr>
+      <tr><td>$\bowtie$</td><td><code>\bowtie</code></td><td>lacet</td></tr>
+      <tr><td>$\lessgtr$</td><td><code>\lessgtr</code></td><td>inférieur ou supérieur</td></tr>
+      <tr><td>$\gtrless$</td><td><code>\gtrless</code></td><td>supérieur ou inférieur</td></tr>
+      <tr><td>$\lesseqgtr$</td><td><code>\lesseqgtr</code></td><td>inférieur, égal ou supérieur</td></tr>
+      <tr><td>$\gtreqless$</td><td><code>\gtreqless</code></td><td>supérieur, égal ou inférieur</td></tr>
+      <tr><td>$\nleq$</td><td><code>\nleq</code></td><td>non inférieur ou égal</td></tr>
+      <tr><td>$\ngeq$</td><td><code>\ngeq</code></td><td>non supérieur ou égal</td></tr>
+      <tr><td>$\nless$</td><td><code>\nless</code></td><td>non inférieur</td></tr>
+      <tr><td>$\ngtr$</td><td><code>\ngtr</code></td><td>non supérieur</td></tr>
+      <tr><td>$\nsim$</td><td><code>\nsim</code></td><td>non semblable</td></tr>
+      <tr><td>$\ncong$</td><td><code>\ncong</code></td><td>non congru</td></tr>
+      <tr><td>$\nprec$</td><td><code>\nprec</code></td><td>ne précède pas</td></tr>
+      <tr><td>$\nsucc$</td><td><code>\nsucc</code></td><td>ne suit pas</td></tr>
+      <tr><td>$\not\subset$</td><td><code>\not\subset</code></td><td>non inclus</td></tr>
+      <tr><td>$\not\supset$</td><td><code>\not\supset</code></td><td>ne contient pas</td></tr>
+      <tr><td>$\nsubseteq$</td><td><code>\nsubseteq</code></td><td>non inclus ou égal</td></tr>
+      <tr><td>$\nsupseteq$</td><td><code>\nsupseteq</code></td><td>ne contient pas ou égal</td></tr>
+      <tr><td>$\vDash$</td><td><code>\vDash</code></td><td>vérifie</td></tr>
+      <tr><td>$\Vdash$</td><td><code>\Vdash</code></td><td>force</td></tr>
+      <tr><td>$\Vvdash$</td><td><code>\Vvdash</code></td><td>force double</td></tr>
+      <tr><td>$\nvdash$</td><td><code>\nvdash</code></td><td>ne démontre pas</td></tr>
+      <tr><td>$\nvDash$</td><td><code>\nvDash</code></td><td>ne vérifie pas</td></tr>
+      <tr><td>$\nVdash$</td><td><code>\nVdash</code></td><td>ne force pas</td></tr>
+      <tr><td>$\nVDash$</td><td><code>\nVDash</code></td><td>ne force pas double</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="fleches">
+  <h2>Flèches</h2>
+  <p>Une double barre (\Rightarrow) exprime l'implication ; une barre oblique (\nRightarrow) la négation.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\to$</td><td><code>\to</code></td><td>vers</td></tr>
+      <tr><td>$\gets$</td><td><code>\gets</code></td><td>revient de</td></tr>
+      <tr><td>$\leftarrow$</td><td><code>\leftarrow</code></td><td>flèche gauche</td></tr>
+      <tr><td>$\rightarrow$</td><td><code>\rightarrow</code></td><td>flèche droite</td></tr>
+      <tr><td>$\uparrow$</td><td><code>\uparrow</code></td><td>flèche haut</td></tr>
+      <tr><td>$\downarrow$</td><td><code>\downarrow</code></td><td>flèche bas</td></tr>
+      <tr><td>$\leftrightarrow$</td><td><code>\leftrightarrow</code></td><td>flèche double</td></tr>
+      <tr><td>$\Leftarrow$</td><td><code>\Leftarrow</code></td><td>implication inverse</td></tr>
+      <tr><td>$\Rightarrow$</td><td><code>\Rightarrow</code></td><td>implication</td></tr>
+      <tr><td>$\Uparrow$</td><td><code>\Uparrow</code></td><td>double flèche haut</td></tr>
+      <tr><td>$\Downarrow$</td><td><code>\Downarrow</code></td><td>double flèche bas</td></tr>
+      <tr><td>$\Leftrightarrow$</td><td><code>\Leftrightarrow</code></td><td>équivalence</td></tr>
+      <tr><td>$\longleftarrow$</td><td><code>\longleftarrow</code></td><td>longue flèche gauche</td></tr>
+      <tr><td>$\longrightarrow$</td><td><code>\longrightarrow</code></td><td>longue flèche droite</td></tr>
+      <tr><td>$\longleftrightarrow$</td><td><code>\longleftrightarrow</code></td><td>longue flèche double</td></tr>
+      <tr><td>$\Longleftarrow$</td><td><code>\Longleftarrow</code></td><td>longue implication inverse</td></tr>
+      <tr><td>$\Longrightarrow$</td><td><code>\Longrightarrow</code></td><td>longue implication</td></tr>
+      <tr><td>$\Longleftrightarrow$</td><td><code>\Longleftrightarrow</code></td><td>longue équivalence</td></tr>
+      <tr><td>$\mapsto$</td><td><code>\mapsto</code></td><td>associe à</td></tr>
+      <tr><td>$\longmapsto$</td><td><code>\longmapsto</code></td><td>longue association</td></tr>
+      <tr><td>$\hookleftarrow$</td><td><code>\hookleftarrow</code></td><td>flèche crochue gauche</td></tr>
+      <tr><td>$\hookrightarrow$</td><td><code>\hookrightarrow</code></td><td>flèche crochue droite</td></tr>
+      <tr><td>$\rightharpoonup$</td><td><code>\rightharpoonup</code></td><td>harpon haut droite</td></tr>
+      <tr><td>$\rightharpoondown$</td><td><code>\rightharpoondown</code></td><td>harpon bas droite</td></tr>
+      <tr><td>$\leftharpoonup$</td><td><code>\leftharpoonup</code></td><td>harpon haut gauche</td></tr>
+      <tr><td>$\leftharpoondown$</td><td><code>\leftharpoondown</code></td><td>harpon bas gauche</td></tr>
+      <tr><td>$\rightleftharpoons$</td><td><code>\rightleftharpoons</code></td><td>harpons opposés</td></tr>
+      <tr><td>$\leftrightharpoons$</td><td><code>\leftrightharpoons</code></td><td>harpons symétriques</td></tr>
+      <tr><td>$\updownarrow$</td><td><code>\updownarrow</code></td><td>flèche verticale double</td></tr>
+      <tr><td>$\Updownarrow$</td><td><code>\Updownarrow</code></td><td>double flèche verticale</td></tr>
+      <tr><td>$\nearrow$</td><td><code>\nearrow</code></td><td>flèche nord-est</td></tr>
+      <tr><td>$\searrow$</td><td><code>\searrow</code></td><td>flèche sud-est</td></tr>
+      <tr><td>$\swarrow$</td><td><code>\swarrow</code></td><td>flèche sud-ouest</td></tr>
+      <tr><td>$\nwarrow$</td><td><code>\nwarrow</code></td><td>flèche nord-ouest</td></tr>
+      <tr><td>$\twoheadrightarrow$</td><td><code>\twoheadrightarrow</code></td><td>flèche double tête</td></tr>
+      <tr><td>$\twoheadleftarrow$</td><td><code>\twoheadleftarrow</code></td><td>flèche double tête gauche</td></tr>
+      <tr><td>$\rightarrowtail$</td><td><code>\rightarrowtail</code></td><td>flèche queue droite</td></tr>
+      <tr><td>$\leftarrowtail$</td><td><code>\leftarrowtail</code></td><td>flèche queue gauche</td></tr>
+      <tr><td>$\curvearrowleft$</td><td><code>\curvearrowleft</code></td><td>flèche courbe gauche</td></tr>
+      <tr><td>$\curvearrowright$</td><td><code>\curvearrowright</code></td><td>flèche courbe droite</td></tr>
+      <tr><td>$\circlearrowleft$</td><td><code>\circlearrowleft</code></td><td>flèche circulaire gauche</td></tr>
+      <tr><td>$\circlearrowright$</td><td><code>\circlearrowright</code></td><td>flèche circulaire droite</td></tr>
+      <tr><td>$\rightsquigarrow$</td><td><code>\rightsquigarrow</code></td><td>flèche ondulée</td></tr>
+      <tr><td>$\leftrightsquigarrow$</td><td><code>\leftrightsquigarrow</code></td><td>flèche ondulée double</td></tr>
+      <tr><td>$\dashrightarrow$</td><td><code>\dashrightarrow</code></td><td>flèche pointillée</td></tr>
+      <tr><td>$\dashleftarrow$</td><td><code>\dashleftarrow</code></td><td>flèche pointillée gauche</td></tr>
+      <tr><td>$\looparrowleft$</td><td><code>\looparrowleft</code></td><td>flèche boucle gauche</td></tr>
+      <tr><td>$\looparrowright$</td><td><code>\looparrowright</code></td><td>flèche boucle droite</td></tr>
+      <tr><td>$\multimap$</td><td><code>\multimap</code></td><td>multi-application</td></tr>
+      <tr><td>$\upuparrows$</td><td><code>\upuparrows</code></td><td>double flèche haut</td></tr>
+      <tr><td>$\downdownarrows$</td><td><code>\downdownarrows</code></td><td>double flèche bas</td></tr>
+      <tr><td>$\upharpoonleft$</td><td><code>\upharpoonleft</code></td><td>harpon haut gauche</td></tr>
+      <tr><td>$\upharpoonright$</td><td><code>\upharpoonright</code></td><td>harpon haut droite</td></tr>
+      <tr><td>$\downharpoonleft$</td><td><code>\downharpoonleft</code></td><td>harpon bas gauche</td></tr>
+      <tr><td>$\downharpoonright$</td><td><code>\downharpoonright</code></td><td>harpon bas droite</td></tr>
+      <tr><td>$\leftleftarrows$</td><td><code>\leftleftarrows</code></td><td>double flèche gauche</td></tr>
+      <tr><td>$\rightrightarrows$</td><td><code>\rightrightarrows</code></td><td>double flèche droite</td></tr>
+      <tr><td>$\leftrightarrows$</td><td><code>\leftrightarrows</code></td><td>flèches croisées</td></tr>
+      <tr><td>$\rightleftarrows$</td><td><code>\rightleftarrows</code></td><td>flèches croisées inverses</td></tr>
+      <tr><td>$\Lleftarrow$</td><td><code>\Lleftarrow</code></td><td>triple flèche gauche</td></tr>
+      <tr><td>$\Rrightarrow$</td><td><code>\Rrightarrow</code></td><td>triple flèche droite</td></tr>
+      <tr><td>$\nleftarrow$</td><td><code>\nleftarrow</code></td><td>non flèche gauche</td></tr>
+      <tr><td>$\nrightarrow$</td><td><code>\nrightarrow</code></td><td>non flèche droite</td></tr>
+      <tr><td>$\nLeftarrow$</td><td><code>\nLeftarrow</code></td><td>non implication inverse</td></tr>
+      <tr><td>$\nRightarrow$</td><td><code>\nRightarrow</code></td><td>non implication</td></tr>
+      <tr><td>$\nleftrightarrow$</td><td><code>\nleftrightarrow</code></td><td>non équivalence</td></tr>
+      <tr><td>$\nLeftrightarrow$</td><td><code>\nLeftrightarrow</code></td><td>non équivalence double</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="fleches-annotees">
+  <h2>Flèches annotées</h2>
+  <p>Pour écrire « f » au-dessus d'une flèche ou « défini par » au-dessus d'un signe égal.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\xrightarrow{f}$</td><td><code>\xrightarrow{f}</code></td><td>flèche droite étiquetée f</td></tr>
+      <tr><td>$\xleftarrow{g}$</td><td><code>\xleftarrow{g}</code></td><td>flèche gauche étiquetée g</td></tr>
+      <tr><td>$\xRightarrow{h}$</td><td><code>\xRightarrow{h}</code></td><td>implication étiquetée h</td></tr>
+      <tr><td>$\xLeftarrow{k}$</td><td><code>\xLeftarrow{k}</code></td><td>implication inverse étiquetée k</td></tr>
+      <tr><td>$\xleftrightarrow{\phi}$</td><td><code>\xleftrightarrow{\phi}</code></td><td>flèche double étiquetée</td></tr>
+      <tr><td>$\xmapsto{\psi}$</td><td><code>\xmapsto{\psi}</code></td><td>association étiquetée</td></tr>
+      <tr><td>$\xrightarrow[\text{hypothèse}]{\text{thèse}}$</td><td><code>\xrightarrow[\text{hypothèse}]{\text{thèse}}</code></td><td>flèche avec texte dessous et dessus</td></tr>
+      <tr><td>$\overset{\text{déf}}{=}$</td><td><code>\overset{\text{déf}}{=}</code></td><td>égal par définition</td></tr>
+      <tr><td>$\underset{n\to\infty}{\longrightarrow}$</td><td><code>\underset{n\to\infty}{\longrightarrow}</code></td><td>limite sous une flèche</td></tr>
+      <tr><td>$\stackrel{\text{def}}{=}$</td><td><code>\stackrel{\text{def}}{=}</code></td><td>égal par définition (version courte)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="logique">
+  <h2>Logique et ensembles</h2>
+  <p>Quantificateurs et principaux ensembles de nombres.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\forall$</td><td><code>\forall</code></td><td>pour tout</td></tr>
+      <tr><td>$\exists$</td><td><code>\exists</code></td><td>il existe</td></tr>
+      <tr><td>$\nexists$</td><td><code>\nexists</code></td><td>il n'existe pas</td></tr>
+      <tr><td>$\neg$</td><td><code>\neg</code></td><td>non</td></tr>
+      <tr><td>$\lnot$</td><td><code>\lnot</code></td><td>non (variante)</td></tr>
+      <tr><td>$\land$</td><td><code>\land</code></td><td>et</td></tr>
+      <tr><td>$\lor$</td><td><code>\lor</code></td><td>ou</td></tr>
+      <tr><td>$\implies$</td><td><code>\implies</code></td><td>implique</td></tr>
+      <tr><td>$\impliedby$</td><td><code>\impliedby</code></td><td>est impliqué par</td></tr>
+      <tr><td>$\iff$</td><td><code>\iff</code></td><td>si et seulement si</td></tr>
+      <tr><td>$\top$</td><td><code>\top</code></td><td>vrai</td></tr>
+      <tr><td>$\bot$</td><td><code>\bot</code></td><td>faux</td></tr>
+      <tr><td>$\emptyset$</td><td><code>\emptyset</code></td><td>ensemble vide</td></tr>
+      <tr><td>$\varnothing$</td><td><code>\varnothing</code></td><td>ensemble vide (variante)</td></tr>
+      <tr><td>$\therefore$</td><td><code>\therefore</code></td><td>donc</td></tr>
+      <tr><td>$\because$</td><td><code>\because</code></td><td>car</td></tr>
+      <tr><td>$\mathbb{N}$</td><td><code>\mathbb{N}</code></td><td>entiers naturels</td></tr>
+      <tr><td>$\mathbb{Z}$</td><td><code>\mathbb{Z}</code></td><td>entiers relatifs</td></tr>
+      <tr><td>$\mathbb{Q}$</td><td><code>\mathbb{Q}</code></td><td>rationnels</td></tr>
+      <tr><td>$\mathbb{R}$</td><td><code>\mathbb{R}</code></td><td>réels</td></tr>
+      <tr><td>$\mathbb{C}$</td><td><code>\mathbb{C}</code></td><td>complexes</td></tr>
+      <tr><td>$\mathbb{P}$</td><td><code>\mathbb{P}</code></td><td>nombres premiers</td></tr>
+      <tr><td>$\mathbb{H}$</td><td><code>\mathbb{H}</code></td><td>quaternions</td></tr>
+      <tr><td>$\aleph$</td><td><code>\aleph</code></td><td>aleph</td></tr>
+      <tr><td>$\beth$</td><td><code>\beth</code></td><td>beth</td></tr>
+      <tr><td>$\gimel$</td><td><code>\gimel</code></td><td>gimel</td></tr>
+      <tr><td>$\daleth$</td><td><code>\daleth</code></td><td>daleth</td></tr>
+      <tr><td>$\wp$</td><td><code>\wp</code></td><td>P de Weierstrass</td></tr>
+      <tr><td>$\complement$</td><td><code>\complement</code></td><td>complémentaire</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="analyse">
+  <h2>Analyse, limites et intégrales</h2>
+  <p>Les bornes s'écrivent avec _ (indice) et ^ (exposant).</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\infty$</td><td><code>\infty</code></td><td>infini</td></tr>
+      <tr><td>$\partial$</td><td><code>\partial</code></td><td>dérivée partielle</td></tr>
+      <tr><td>$\nabla$</td><td><code>\nabla</code></td><td>nabla (gradient)</td></tr>
+      <tr><td>$\prime$</td><td><code>\prime</code></td><td>prime</td></tr>
+      <tr><td>$\backprime$</td><td><code>\backprime</code></td><td>prime inversé</td></tr>
+      <tr><td>$\lim_{x \to 0}$</td><td><code>\lim_{x \to 0}</code></td><td>limite quand x tend vers 0</td></tr>
+      <tr><td>$\lim_{n \to \infty}$</td><td><code>\lim_{n \to \infty}</code></td><td>limite quand n tend vers l'infini</td></tr>
+      <tr><td>$\limsup_{n \to \infty}$</td><td><code>\limsup_{n \to \infty}</code></td><td>limite supérieure</td></tr>
+      <tr><td>$\liminf_{n \to \infty}$</td><td><code>\liminf_{n \to \infty}</code></td><td>limite inférieure</td></tr>
+      <tr><td>$\displaystyle\sum_{k=1}^{n}$</td><td><code>\displaystyle\sum_{k=1}^{n}</code></td><td>somme de k = 1 à n</td></tr>
+      <tr><td>$\displaystyle\prod_{i=1}^{n}$</td><td><code>\displaystyle\prod_{i=1}^{n}</code></td><td>produit de i = 1 à n</td></tr>
+      <tr><td>$\displaystyle\int_{a}^{b}$</td><td><code>\displaystyle\int_{a}^{b}</code></td><td>intégrale de a à b</td></tr>
+      <tr><td>$\iint_{D}$</td><td><code>\iint_{D}</code></td><td>intégrale double sur D</td></tr>
+      <tr><td>$\iiint_{V}$</td><td><code>\iiint_{V}</code></td><td>intégrale triple sur V</td></tr>
+      <tr><td>$\oint_{C}$</td><td><code>\oint_{C}</code></td><td>intégrale curviligne sur C</td></tr>
+      <tr><td>$\oiint_{S}$</td><td><code>\oiint_{S}</code></td><td>intégrale de surface fermée</td></tr>
+      <tr><td>$\oiiint_{V}$</td><td><code>\oiiint_{V}</code></td><td>intégrale de volume fermée</td></tr>
+      <tr><td>$\int_{-\infty}^{+\infty}$</td><td><code>\int_{-\infty}^{+\infty}</code></td><td>intégrale sur toute la droite réelle</td></tr>
+      <tr><td>$\int_a^b f(x)\,dx$</td><td><code>\int_a^b f(x)\,dx</code></td><td>intégrale d'une fonction</td></tr>
+      <tr><td>$\frac{dy}{dx}$</td><td><code>\frac{dy}{dx}</code></td><td>dérivée de y par rapport à x</td></tr>
+      <tr><td>$\frac{d^2y}{dx^2}$</td><td><code>\frac{d^2y}{dx^2}</code></td><td>dérivée seconde</td></tr>
+      <tr><td>$\frac{\partial f}{\partial x}$</td><td><code>\frac{\partial f}{\partial x}</code></td><td>dérivée partielle de f par rapport à x</td></tr>
+      <tr><td>$\left.\frac{df}{dx}\right|_{x=0}$</td><td><code>\left.\frac{df}{dx}\right|_{x=0}</code></td><td>dérivée évaluée en 0</td></tr>
+      <tr><td>$\sqrt{x}$</td><td><code>\sqrt{x}</code></td><td>racine carrée</td></tr>
+      <tr><td>$\sqrt[3]{x}$</td><td><code>\sqrt[3]{x}</code></td><td>racine cubique</td></tr>
+      <tr><td>$\sqrt[n]{x}$</td><td><code>\sqrt[n]{x}</code></td><td>racine n-ième</td></tr>
+      <tr><td>$\dot{x}$</td><td><code>\dot{x}</code></td><td>dérivée temporelle</td></tr>
+      <tr><td>$\ddot{x}$</td><td><code>\ddot{x}</code></td><td>dérivée seconde temporelle</td></tr>
+      <tr><td>$\Delta x$</td><td><code>\Delta x</code></td><td>accroissement fini</td></tr>
+      <tr><td>$\delta x$</td><td><code>\delta x</code></td><td>petit accroissement</td></tr>
+      <tr><td>$\varepsilon$</td><td><code>\varepsilon</code></td><td>epsilon de limite</td></tr>
+      <tr><td>$\exp(x)$</td><td><code>\exp(x)</code></td><td>exponentielle</td></tr>
+      <tr><td>$\ln(x)$</td><td><code>\ln(x)</code></td><td>logarithme népérien</td></tr>
+      <tr><td>$e^{i\pi} + 1 = 0$</td><td><code>e^{i\pi} + 1 = 0</code></td><td>identité d'Euler</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="geometrie">
+  <h2>Géométrie</h2>
+  <p>Angles, figures et notations de segments. Les chapeaux et flèches au-dessus des lettres se font avec les accents (section suivante).</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\angle$</td><td><code>\angle</code></td><td>angle</td></tr>
+      <tr><td>$\measuredangle$</td><td><code>\measuredangle</code></td><td>angle mesuré</td></tr>
+      <tr><td>$\sphericalangle$</td><td><code>\sphericalangle</code></td><td>angle sphérique</td></tr>
+      <tr><td>$\triangle$</td><td><code>\triangle</code></td><td>triangle</td></tr>
+      <tr><td>$\blacktriangle$</td><td><code>\blacktriangle</code></td><td>triangle plein</td></tr>
+      <tr><td>$\vartriangle$</td><td><code>\vartriangle</code></td><td>triangle (variante)</td></tr>
+      <tr><td>$\triangledown$</td><td><code>\triangledown</code></td><td>triangle bas</td></tr>
+      <tr><td>$\blacktriangledown$</td><td><code>\blacktriangledown</code></td><td>triangle bas plein</td></tr>
+      <tr><td>$\vartriangleleft$</td><td><code>\vartriangleleft</code></td><td>petit triangle gauche</td></tr>
+      <tr><td>$\vartriangleright$</td><td><code>\vartriangleright</code></td><td>petit triangle droit</td></tr>
+      <tr><td>$\square$</td><td><code>\square</code></td><td>carré</td></tr>
+      <tr><td>$\blacksquare$</td><td><code>\blacksquare</code></td><td>carré plein</td></tr>
+      <tr><td>$\lozenge$</td><td><code>\lozenge</code></td><td>losange</td></tr>
+      <tr><td>$\blacklozenge$</td><td><code>\blacklozenge</code></td><td>losange plein</td></tr>
+      <tr><td>$\bigstar$</td><td><code>\bigstar</code></td><td>grande étoile</td></tr>
+      <tr><td>$\odot$</td><td><code>\odot</code></td><td>cercle pointé</td></tr>
+      <tr><td>$90^\circ$</td><td><code>90^\circ</code></td><td>angle droit en degrés</td></tr>
+      <tr><td>$\widehat{ABC}$</td><td><code>\widehat{ABC}</code></td><td>angle ABC</td></tr>
+      <tr><td>$\Delta ABC$</td><td><code>\Delta ABC</code></td><td>triangle ABC</td></tr>
+      <tr><td>$\overrightarrow{AB}$</td><td><code>\overrightarrow{AB}</code></td><td>vecteur AB</td></tr>
+      <tr><td>$\overline{AB}$</td><td><code>\overline{AB}</code></td><td>segment AB</td></tr>
+      <tr><td>$\overleftrightarrow{AB}$</td><td><code>\overleftrightarrow{AB}</code></td><td>droite AB</td></tr>
+      <tr><td>$\overset{\frown}{AB}$</td><td><code>\overset{\frown}{AB}</code></td><td>arc AB</td></tr>
+      <tr><td>$\lVert \overrightarrow{AB} \rVert$</td><td><code>\lVert \overrightarrow{AB} \rVert</code></td><td>norme du vecteur AB</td></tr>
+      <tr><td>$\vec{u} \cdot \vec{v}$</td><td><code>\vec{u} \cdot \vec{v}</code></td><td>produit scalaire</td></tr>
+      <tr><td>$\lVert \vec{u} \rVert$</td><td><code>\lVert \vec{u} \rVert</code></td><td>norme d'un vecteur</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="accents">
+  <h2>Accents et décorations</h2>
+  <p>Les variantes « wide » s'étirent sur plusieurs lettres ; \overset et \underset placent un contenu au-dessus ou en dessous.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\hat{x}$</td><td><code>\hat{x}</code></td><td>chapeau</td></tr>
+      <tr><td>$\widehat{ABC}$</td><td><code>\widehat{ABC}</code></td><td>chapeau large</td></tr>
+      <tr><td>$\bar{x}$</td><td><code>\bar{x}</code></td><td>barre</td></tr>
+      <tr><td>$\overline{AB}$</td><td><code>\overline{AB}</code></td><td>barre large</td></tr>
+      <tr><td>$\underline{AB}$</td><td><code>\underline{AB}</code></td><td>souligné</td></tr>
+      <tr><td>$\vec{v}$</td><td><code>\vec{v}</code></td><td>vecteur</td></tr>
+      <tr><td>$\overrightarrow{AB}$</td><td><code>\overrightarrow{AB}</code></td><td>flèche large</td></tr>
+      <tr><td>$\overleftarrow{AB}$</td><td><code>\overleftarrow{AB}</code></td><td>flèche large gauche</td></tr>
+      <tr><td>$\overleftrightarrow{AB}$</td><td><code>\overleftrightarrow{AB}</code></td><td>flèche large double</td></tr>
+      <tr><td>$\dot{x}$</td><td><code>\dot{x}</code></td><td>point</td></tr>
+      <tr><td>$\ddot{x}$</td><td><code>\ddot{x}</code></td><td>deux points</td></tr>
+      <tr><td>$\overset{\cdot\cdot\cdot}{x}$</td><td><code>\overset{\cdot\cdot\cdot}{x}</code></td><td>trois points</td></tr>
+      <tr><td>$\tilde{x}$</td><td><code>\tilde{x}</code></td><td>tilde</td></tr>
+      <tr><td>$\widetilde{ABC}$</td><td><code>\widetilde{ABC}</code></td><td>tilde large</td></tr>
+      <tr><td>$\breve{x}$</td><td><code>\breve{x}</code></td><td>bref</td></tr>
+      <tr><td>$\check{x}$</td><td><code>\check{x}</code></td><td>caron</td></tr>
+      <tr><td>$\acute{x}$</td><td><code>\acute{x}</code></td><td>accent aigu</td></tr>
+      <tr><td>$\grave{x}$</td><td><code>\grave{x}</code></td><td>accent grave</td></tr>
+      <tr><td>$\mathring{x}$</td><td><code>\mathring{x}</code></td><td>rond</td></tr>
+      <tr><td>$\overbrace{a+b}^{n}$</td><td><code>\overbrace{a+b}^{n}</code></td><td>accolade au-dessus</td></tr>
+      <tr><td>$\underbrace{a+b}_{n}$</td><td><code>\underbrace{a+b}_{n}</code></td><td>accolade en dessous</td></tr>
+      <tr><td>$\overset{!}{=}$</td><td><code>\overset{!}{=}</code></td><td>égal surmonté</td></tr>
+      <tr><td>$\underset{n}{\to}$</td><td><code>\underset{n}{\to}</code></td><td>flèche avec texte dessous</td></tr>
+      <tr><td>$\boxed{E=mc^2}$</td><td><code>\boxed{E=mc^2}</code></td><td>formule encadrée</td></tr>
+      <tr><td>$\cancel{x}$</td><td><code>\cancel{x}</code></td><td>barré</td></tr>
+      <tr><td>$\bcancel{x}$</td><td><code>\bcancel{x}</code></td><td>barré en sens inverse</td></tr>
+      <tr><td>$\xcancel{x}$</td><td><code>\xcancel{x}</code></td><td>barré en croix</td></tr>
+      <tr><td>$\sout{x}$</td><td><code>\sout{x}</code></td><td>texte barré</td></tr>
+      <tr><td>$\phantom{x}$</td><td><code>\phantom{x}</code></td><td>espace réservé</td></tr>
+      <tr><td>$\hphantom{x}$</td><td><code>\hphantom{x}</code></td><td>espace horizontal réservé</td></tr>
+      <tr><td>$\vphantom{x}$</td><td><code>\vphantom{x}</code></td><td>espace vertical réservé</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="delimiteurs">
+  <h2>Délimiteurs, fractions et racines</h2>
+  <p>\left et \right adaptent la taille des parenthèses au contenu ; le délimiteur opposé peut être un point (\left.) pour ne rien afficher.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\left( \frac{a}{b} \right)$</td><td><code>\left( \frac{a}{b} \right)</code></td><td>parenthèses adaptatives</td></tr>
+      <tr><td>$\left[ \frac{a}{b} \right]$</td><td><code>\left[ \frac{a}{b} \right]</code></td><td>crochets adaptatifs</td></tr>
+      <tr><td>$\left\{ \frac{a}{b} \right\}$</td><td><code>\left\{ \frac{a}{b} \right\}</code></td><td>accolades adaptatives</td></tr>
+      <tr><td>$\left| x \right|$</td><td><code>\left| x \right|</code></td><td>valeur absolue</td></tr>
+      <tr><td>$\left\| \vec{u} \right\|$</td><td><code>\left\| \vec{u} \right\|</code></td><td>norme</td></tr>
+      <tr><td>$\langle u, v \rangle$</td><td><code>\langle u, v \rangle</code></td><td>produit scalaire (crochets angulaires)</td></tr>
+      <tr><td>$\lfloor x \rfloor$</td><td><code>\lfloor x \rfloor</code></td><td>partie entière inférieure</td></tr>
+      <tr><td>$\lceil x \rceil$</td><td><code>\lceil x \rceil</code></td><td>partie entière supérieure</td></tr>
+      <tr><td>$\lvert x \rvert$</td><td><code>\lvert x \rvert</code></td><td>valeur absolue (variante)</td></tr>
+      <tr><td>$\lVert x \rVert$</td><td><code>\lVert x \rVert</code></td><td>norme (variante)</td></tr>
+      <tr><td>$\vert$</td><td><code>\vert</code></td><td>barre verticale</td></tr>
+      <tr><td>$\Vert$</td><td><code>\Vert</code></td><td>double barre verticale</td></tr>
+      <tr><td>$\backslash$</td><td><code>\backslash</code></td><td>barre oblique inverse</td></tr>
+      <tr><td>$\frac{a}{b}$</td><td><code>\frac{a}{b}</code></td><td>fraction</td></tr>
+      <tr><td>$\dfrac{a}{b}$</td><td><code>\dfrac{a}{b}</code></td><td>fraction en taille normale</td></tr>
+      <tr><td>$\tfrac{a}{b}$</td><td><code>\tfrac{a}{b}</code></td><td>petite fraction</td></tr>
+      <tr><td>$\cfrac{1}{1+\frac{1}{x}}$</td><td><code>\cfrac{1}{1+\frac{1}{x}}</code></td><td>fraction continue</td></tr>
+      <tr><td>$\binom{n}{k}$</td><td><code>\binom{n}{k}</code></td><td>coefficient binomial</td></tr>
+      <tr><td>$\dbinom{n}{k}$</td><td><code>\dbinom{n}{k}</code></td><td>binomial en taille normale</td></tr>
+      <tr><td>$\tbinom{n}{k}$</td><td><code>\tbinom{n}{k}</code></td><td>petit binomial</td></tr>
+      <tr><td>$\substack{n \to \infty \\ k \to 0}$</td><td><code>\substack{n \to \infty \\ k \to 0}</code></td><td>indice sur plusieurs lignes</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="grands-operateurs">
+  <h2>Grands opérateurs</h2>
+  <p>Affichés en taille normale avec \displaystyle, comme dans une formule centrée.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\displaystyle\sum_{k=1}^{n}$</td><td><code>\displaystyle\sum_{k=1}^{n}</code></td><td>somme</td></tr>
+      <tr><td>$\displaystyle\prod_{i=1}^{n}$</td><td><code>\displaystyle\prod_{i=1}^{n}</code></td><td>produit</td></tr>
+      <tr><td>$\displaystyle\coprod_{i}$</td><td><code>\displaystyle\coprod_{i}</code></td><td>coproduit</td></tr>
+      <tr><td>$\displaystyle\int_{a}^{b}$</td><td><code>\displaystyle\int_{a}^{b}</code></td><td>intégrale</td></tr>
+      <tr><td>$\displaystyle\iint_{D}$</td><td><code>\displaystyle\iint_{D}</code></td><td>intégrale double</td></tr>
+      <tr><td>$\displaystyle\iiint_{V}$</td><td><code>\displaystyle\iiint_{V}</code></td><td>intégrale triple</td></tr>
+      <tr><td>$\displaystyle\oint_{C}$</td><td><code>\displaystyle\oint_{C}</code></td><td>intégrale curviligne</td></tr>
+      <tr><td>$\displaystyle\oiint_{S}$</td><td><code>\displaystyle\oiint_{S}</code></td><td>intégrale de surface</td></tr>
+      <tr><td>$\displaystyle\bigcap_{i}$</td><td><code>\displaystyle\bigcap_{i}</code></td><td>grande intersection</td></tr>
+      <tr><td>$\displaystyle\bigcup_{i}$</td><td><code>\displaystyle\bigcup_{i}</code></td><td>grande réunion</td></tr>
+      <tr><td>$\displaystyle\bigsqcup_{i}$</td><td><code>\displaystyle\bigsqcup_{i}</code></td><td>grande réunion disjointe</td></tr>
+      <tr><td>$\displaystyle\bigvee_{i}$</td><td><code>\displaystyle\bigvee_{i}</code></td><td>grand ou</td></tr>
+      <tr><td>$\displaystyle\bigwedge_{i}$</td><td><code>\displaystyle\bigwedge_{i}</code></td><td>grand et</td></tr>
+      <tr><td>$\displaystyle\bigodot_{i}$</td><td><code>\displaystyle\bigodot_{i}</code></td><td>grand produit cerclé</td></tr>
+      <tr><td>$\displaystyle\bigoplus_{i}$</td><td><code>\displaystyle\bigoplus_{i}</code></td><td>grande somme directe</td></tr>
+      <tr><td>$\displaystyle\bigotimes_{i}$</td><td><code>\displaystyle\bigotimes_{i}</code></td><td>grand produit tensoriel</td></tr>
+      <tr><td>$\displaystyle\biguplus_{i}$</td><td><code>\displaystyle\biguplus_{i}</code></td><td>grande union multiset</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="fonctions">
+  <h2>Fonctions et opérateurs nommés</h2>
+  <p>Écrits en romain pour ne pas être confondus avec des variables.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\sin$</td><td><code>\sin</code></td><td>sinus</td></tr>
+      <tr><td>$\cos$</td><td><code>\cos</code></td><td>cosinus</td></tr>
+      <tr><td>$\tan$</td><td><code>\tan</code></td><td>tangente</td></tr>
+      <tr><td>$\cot$</td><td><code>\cot</code></td><td>cotangente</td></tr>
+      <tr><td>$\sec$</td><td><code>\sec</code></td><td>sécante</td></tr>
+      <tr><td>$\csc$</td><td><code>\csc</code></td><td>cosécante</td></tr>
+      <tr><td>$\arcsin$</td><td><code>\arcsin</code></td><td>arc sinus</td></tr>
+      <tr><td>$\arccos$</td><td><code>\arccos</code></td><td>arc cosinus</td></tr>
+      <tr><td>$\arctan$</td><td><code>\arctan</code></td><td>arc tangente</td></tr>
+      <tr><td>$\sinh$</td><td><code>\sinh</code></td><td>sinus hyperbolique</td></tr>
+      <tr><td>$\cosh$</td><td><code>\cosh</code></td><td>cosinus hyperbolique</td></tr>
+      <tr><td>$\tanh$</td><td><code>\tanh</code></td><td>tangente hyperbolique</td></tr>
+      <tr><td>$\coth$</td><td><code>\coth</code></td><td>cotangente hyperbolique</td></tr>
+      <tr><td>$\log$</td><td><code>\log</code></td><td>logarithme</td></tr>
+      <tr><td>$\ln$</td><td><code>\ln</code></td><td>logarithme népérien</td></tr>
+      <tr><td>$\lg$</td><td><code>\lg</code></td><td>logarithme décimal</td></tr>
+      <tr><td>$\exp$</td><td><code>\exp</code></td><td>exponentielle</td></tr>
+      <tr><td>$\lim$</td><td><code>\lim</code></td><td>limite</td></tr>
+      <tr><td>$\max$</td><td><code>\max</code></td><td>maximum</td></tr>
+      <tr><td>$\min$</td><td><code>\min</code></td><td>minimum</td></tr>
+      <tr><td>$\sup$</td><td><code>\sup</code></td><td>borne supérieure</td></tr>
+      <tr><td>$\inf$</td><td><code>\inf</code></td><td>borne inférieure</td></tr>
+      <tr><td>$\det$</td><td><code>\det</code></td><td>déterminant</td></tr>
+      <tr><td>$\gcd$</td><td><code>\gcd</code></td><td>plus grand commun diviseur</td></tr>
+      <tr><td>$\Pr$</td><td><code>\Pr</code></td><td>probabilité</td></tr>
+      <tr><td>$\deg$</td><td><code>\deg</code></td><td>degré</td></tr>
+      <tr><td>$\dim$</td><td><code>\dim</code></td><td>dimension</td></tr>
+      <tr><td>$\ker$</td><td><code>\ker</code></td><td>noyau</td></tr>
+      <tr><td>$\hom$</td><td><code>\hom</code></td><td>homomorphismes</td></tr>
+      <tr><td>$\arg$</td><td><code>\arg</code></td><td>argument</td></tr>
+      <tr><td>$\operatorname{argmax}$</td><td><code>\operatorname{argmax}</code></td><td>argument du maximum</td></tr>
+      <tr><td>$\sin^2 x + \cos^2 x = 1$</td><td><code>\sin^2 x + \cos^2 x = 1</code></td><td>identité trigonométrique</td></tr>
+      <tr><td>$\tan x = \frac{\sin x}{\cos x}$</td><td><code>\tan x = \frac{\sin x}{\cos x}</code></td><td>tangente et sinus/cosinus</td></tr>
+      <tr><td>$\ln(e^x) = x$</td><td><code>\ln(e^x) = x</code></td><td>logarithme et exponentielle</td></tr>
+      <tr><td>$\log_2 8 = 3$</td><td><code>\log_2 8 = 3</code></td><td>logarithme de base 2</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section class="course-section" id="divers">
+  <h2>Symboles divers et mise en forme</h2>
+  <p>Lettres spéciales, symboles usuels, espaces et polices.</p>
+  <div class="table-wrap">
+    <table class="latex-table">
+      <thead><tr><th>Rendu</th><th>LaTeX</th><th>Description</th></tr></thead>
+      <tbody>
+      <tr><td>$\ell$</td><td><code>\ell</code></td><td>l cursif</td></tr>
+      <tr><td>$\hbar$</td><td><code>\hbar</code></td><td>h barre</td></tr>
+      <tr><td>$\imath$</td><td><code>\imath</code></td><td>i sans point</td></tr>
+      <tr><td>$\jmath$</td><td><code>\jmath</code></td><td>j sans point</td></tr>
+      <tr><td>$\Re$</td><td><code>\Re</code></td><td>partie réelle</td></tr>
+      <tr><td>$\Im$</td><td><code>\Im</code></td><td>partie imaginaire</td></tr>
+      <tr><td>$\checkmark$</td><td><code>\checkmark</code></td><td>coche</td></tr>
+      <tr><td>$\S$</td><td><code>\S</code></td><td>paragraphe</td></tr>
+      <tr><td>$\P$</td><td><code>\P</code></td><td>pied de mouche</td></tr>
+      <tr><td>$\copyright$</td><td><code>\copyright</code></td><td>copyright</td></tr>
+      <tr><td>$\pounds$</td><td><code>\pounds</code></td><td>livre sterling</td></tr>
+      <tr><td>$\yen$</td><td><code>\yen</code></td><td>yen</td></tr>
+      <tr><td>$\text{\textdollar}$</td><td><code>\text{\textdollar}</code></td><td>dollar</td></tr>
+      <tr><td>$\%$</td><td><code>\%</code></td><td>pour cent</td></tr>
+      <tr><td>$\#$</td><td><code>\#</code></td><td>dièse</td></tr>
+      <tr><td>$\&$</td><td><code>\&amp;</code></td><td>esperluette</td></tr>
+      <tr><td>$\_$</td><td><code>\_</code></td><td>tiret bas</td></tr>
+      <tr><td>$\{$</td><td><code>\{</code></td><td>accolade ouvrante</td></tr>
+      <tr><td>$\}$</td><td><code>\}</code></td><td>accolade fermante</td></tr>
+      <tr><td>$\ldots$</td><td><code>\ldots</code></td><td>points de suspension</td></tr>
+      <tr><td>$\cdots$</td><td><code>\cdots</code></td><td>points centrés</td></tr>
+      <tr><td>$\vdots$</td><td><code>\vdots</code></td><td>points verticaux</td></tr>
+      <tr><td>$\ddots$</td><td><code>\ddots</code></td><td>points diagonaux</td></tr>
+      <tr><td>$\dots$</td><td><code>\dots</code></td><td>points</td></tr>
+      <tr><td>$\mathbb{1}$</td><td><code>\mathbb{1}</code></td><td>indicatrice</td></tr>
+      <tr><td>$\mathcal{F}$</td><td><code>\mathcal{F}</code></td><td>F calligraphique</td></tr>
+      <tr><td>$\mathfrak{g}$</td><td><code>\mathfrak{g}</code></td><td>g gothique</td></tr>
+      <tr><td>$\mathbf{v}$</td><td><code>\mathbf{v}</code></td><td>vecteur gras</td></tr>
+      <tr><td>$\mathit{x}$</td><td><code>\mathit{x}</code></td><td>italique</td></tr>
+      <tr><td>$\mathrm{d}$</td><td><code>\mathrm{d}</code></td><td>d romain (différentielle)</td></tr>
+      <tr><td>$\mathsf{T}$</td><td><code>\mathsf{T}</code></td><td>sans empattement</td></tr>
+      <tr><td>$\mathtt{code}$</td><td><code>\mathtt{code}</code></td><td>chasse fixe</td></tr>
+      <tr><td>$\boldsymbol{\alpha}$</td><td><code>\boldsymbol{\alpha}</code></td><td>alpha gras</td></tr>
+      <tr><td>$\text{pour tout } x$</td><td><code>\text{pour tout } x</code></td><td>texte dans une formule</td></tr>
+      <tr><td>$\textcolor{red}{x}$</td><td><code>\textcolor{red}{x}</code></td><td>texte coloré</td></tr>
+      <tr><td>$\colorbox{yellow}{x}$</td><td><code>\colorbox{yellow}{x}</code></td><td>fond coloré</td></tr>
+      <tr><td>$\hspace{1cm}$</td><td><code>\hspace{1cm}</code></td><td>espace horizontal de 1 cm</td></tr>
+      <tr><td>$a\quad b$</td><td><code>a\quad b</code></td><td>grand espace</td></tr>
+      <tr><td>$a\qquad b$</td><td><code>a\qquad b</code></td><td>très grand espace</td></tr>
+      <tr><td>$a\,b$</td><td><code>a\,b</code></td><td>espace fine</td></tr>
+      <tr><td>$a\:b$</td><td><code>a\:b</code></td><td>espace moyenne</td></tr>
+      <tr><td>$a\;b$</td><td><code>a\;b</code></td><td>espace large</td></tr>
+      <tr><td>$a\!b$</td><td><code>a\!b</code></td><td>espace négative</td></tr>
+      <tr><td>$\displaystyle$</td><td><code>\displaystyle</code></td><td>style d'affichage</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section></div>
+          
+        </article>
+        
+      </div>
+    </main>
+  </body>
+</html>

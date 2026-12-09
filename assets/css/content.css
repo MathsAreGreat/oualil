@@ -1,0 +1,356 @@
+/* Typographie du contenu d'auteur + boîtes pédagogiques.
+   Thème clair « Campus » : cartes à liseré coloré, encadrés teintés.
+   Cible .prose / .content-area (+ surcharges .lesson-body).
+   Les étiquettes (.box-label) sont injectées par js/content-render.js. */
+
+/* ==========================================================================
+   1. Palette (une couleur par type — bordure et titre partagent la même)
+   ========================================================================== */
+:root {
+  --primary: #5145e5;
+  --accent: #8b5cf6;
+  --glass-border: #e7e4dc;
+  --text-light: #454a55;
+  --text-muted: #63676f;
+
+  /* Types de boîtes / cartes (jolis, distincts) */
+  --c-definition:  #0f766e; /* sarcelle */
+  --c-theorem:     #4f46e5; /* indigo */
+  --c-property:    #0284c7; /* bleu ciel */
+  --c-corollary:   #15803d; /* vert */
+  --c-remark:      #64748b; /* ardoise */
+  --c-example:     #b45309; /* ambre */
+  --c-exercise:    #e11d48; /* rose */
+  --c-correction:  #0d9488; /* turquoise */
+  --c-proof:       #7c3aed; /* violet */
+  --c-application: #9333ea; /* mauve */
+  --c-tip:         #059669; /* émeraude */
+
+  /* Alias hérités */
+  --theorem: var(--c-theorem);
+  --definition: var(--c-definition);
+  --exercise: var(--c-exercise);
+  --corollary: var(--c-corollary);
+  --proof: var(--c-proof);
+}
+
+/* ==========================================================================
+   2. Typographie de base (.prose / .content-area)
+   ========================================================================== */
+.prose,
+.content-area {
+  line-height: 1.85;
+  color: #40485a;
+  font-size: 1.05rem;
+}
+
+.prose p, .content-area p { margin-bottom: 1.35rem; }
+.prose strong, .content-area strong { color: #2f3646; font-weight: 700; }
+.prose em, .content-area em { color: var(--text-muted); }
+
+.prose h1, .content-area h1 { font-size: 2.25rem; font-weight: 800; margin: 1.5rem 0 1rem; color: #2f3646; }
+.prose h2, .content-area h2, .course-section h2 {
+  display: flex; align-items: center; gap: 0.75rem;
+  margin: 0 0 1.5rem; font-size: 1.5rem; font-weight: 700; color: var(--primary);
+  letter-spacing: -0.02em; scroll-margin-top: 1.5rem;
+}
+.prose h2::after, .content-area h2::after, .course-section h2::after {
+  content: ""; flex: 1; height: 1px;
+  background: linear-gradient(to right, rgba(81, 69, 229, 0.22), transparent);
+}
+.prose h3, .content-area h3, .course-section h3 { color: var(--primary); font-size: 1.2rem; font-weight: 600; margin: 2rem 0 1rem; }
+.prose h4, .content-area h4 { font-size: 1.1rem; font-weight: 600; margin: 1rem 0 0.5rem; color: #40485a; }
+
+.prose ul, .prose ol, .content-area ul, .content-area ol { margin: 0.75rem 0; padding-left: 1.5rem; color: #4f5768; }
+.prose li, .content-area li { margin: 0.35rem 0; }
+.prose a, .content-area a { color: var(--primary); text-decoration: none; }
+.prose a:hover, .content-area a:hover { text-decoration: underline; }
+
+.prose blockquote, .content-area blockquote {
+  border-left: 4px solid #d5d0c2; padding: 0.9rem 1.1rem; margin: 1rem 0;
+  background: #faf8f2; border-radius: 0 10px 10px 0; color: var(--text-muted); font-style: italic;
+}
+.prose img, .content-area img { max-width: 100%; height: auto; border-radius: 0.75rem; }
+
+.prose code:not([class*="language-"]), .content-area code:not([class*="language-"]) {
+  background: #f1efe8; color: #6b4fa0; padding: 0.2rem 0.5rem; border-radius: 6px;
+  font-family: "Fira Code", "Consolas", monospace; font-size: 0.88em; border: 1px solid #e0dccf;
+}
+.prose pre, .content-area pre { background: #f6f4ee; border: 1px solid #e2ded2; border-radius: 0.75rem; padding: 1rem; overflow-x: auto; margin: 1rem 0; }
+.prose pre code, .content-area pre code { background: none; padding: 0; border: 0; color: #3a4150; }
+
+.prose table, .content-area table { width: 100%; border-collapse: collapse; margin: 1rem 0; color: #40485a; }
+.prose th, .prose td, .content-area th, .content-area td { border: 1px solid #dcd8cd; padding: 0.5rem 0.75rem; }
+.prose th, .content-area th { background: #f2f0ea; color: #3a4150; font-weight: 700; }
+
+.prose .katex, .content-area .katex { font-size: 1.15em; }
+.prose .katex-display, .content-area .katex-display { margin: 1.75rem 0; overflow-x: auto; overflow-y: hidden; padding: 0.5rem 0; }
+
+.prose section, .content-area section { margin: 2.5rem 0; }
+
+/* ==========================================================================
+   3. Sections & introduction
+   ========================================================================== */
+.course-section { margin: 3rem 0; scroll-margin-top: 1.5rem; }
+.course-intro {
+  font-size: 1.1rem; line-height: 1.9; color: var(--text-muted);
+  margin-bottom: 3rem; padding: 1.75rem 2rem; border-radius: 12px;
+  background: #faf8f3; border: 1px solid var(--glass-border);
+}
+
+/* ==========================================================================
+   4. Boîtes pédagogiques (.content-box + variantes) — couleur unique par type
+   ========================================================================== */
+.content-box {
+  --box-c: var(--primary);
+  margin: 1.75rem 0; padding: 2rem 2.25rem; border-radius: 10px;
+  border: 1px solid color-mix(in srgb, var(--box-c) 22%, #e7e4db);
+  border-top: 4px solid var(--box-c);
+  position: relative; background: #fffefb;
+  box-shadow: 0 4px 14px rgba(60, 58, 52, 0.06);
+  transition: box-shadow 0.3s, border-color 0.3s;
+}
+.content-box:hover { box-shadow: 0 6px 18px rgba(60, 58, 52, 0.1); }
+.content-box p:last-child { margin-bottom: 0; }
+.content-box ul, .content-box ol { margin: 0.75rem 0 0 1.25rem; color: #4f5768; }
+.content-box ul li, .content-box ol li { margin-bottom: 0.4rem; }
+
+/* Titre injecté (js/content-render.js) — même couleur que la bordure */
+.content-box .box-label {
+  display: block; margin: 0 0 0.9rem; padding: 0; background: none; border-radius: 0;
+  font-size: 1.05rem; font-weight: 700; text-transform: none; letter-spacing: 0;
+  color: var(--box-c);
+}
+
+/* Variantes (English class names only) */
+.definition-box  { --box-c: var(--c-definition); }
+.theorem-box     { --box-c: var(--c-theorem); }
+.property-box    { --box-c: var(--c-property); }
+.corollary-box   { --box-c: var(--c-corollary); }
+.remark-box      { --box-c: var(--c-remark); }
+.exercise-box    { --box-c: var(--c-exercise); }
+.correction-box  { --box-c: var(--c-correction); }
+.proof-box       { --box-c: var(--c-proof); }
+.application-box { --box-c: var(--c-application); }
+
+/* Exemple : encadré teinté à liseré gauche (même couleur titre/bordure) */
+.example-box {
+  --box-c: var(--c-example);
+  background: color-mix(in srgb, var(--box-c) 8%, #fffefb);
+  border: 1px solid transparent;
+  border-left: 4px solid var(--box-c);
+  border-top: 1px solid transparent;
+  border-radius: 8px; padding: 1.5rem 1.75rem; box-shadow: none;
+}
+
+/* ==========================================================================
+   5. Cartes mathématiques (.math-card) — bordure gauche = titre
+   ========================================================================== */
+.math-card {
+  --card-c: var(--primary);
+  background: #fffefb; border: 1px solid #e7e4db; border-left: 4px solid var(--card-c);
+  border-radius: 12px; padding: 1.75rem; margin: 2rem 0;
+  box-shadow: 0 4px 14px rgba(60, 58, 52, 0.06);
+}
+.math-card .card-title {
+  color: var(--card-c);
+  font-weight: 700; text-transform: uppercase; font-size: 0.8rem;
+  letter-spacing: 0.12em; margin-bottom: 1rem; display: block;
+}
+.math-card.definition  { --card-c: var(--c-definition); }
+.math-card.theorem     { --card-c: var(--c-theorem); }
+.math-card.property    { --card-c: var(--c-property); }
+.math-card.corollary   { --card-c: var(--c-corollary); }
+.math-card.remark      { --card-c: var(--c-remark); }
+.math-card.example     { --card-c: var(--c-example); }
+.math-card.exercise    { --card-c: var(--c-exercise); }
+.math-card.correction  { --card-c: var(--c-correction); }
+.math-card.proof       { --card-c: var(--c-proof); }
+.math-card.application { --card-c: var(--c-application); }
+.math-card.tip         { --card-c: var(--c-tip); }
+
+/* ==========================================================================
+   6. Mise en page « leçon » (.lesson-banner / .lesson-body)
+   ========================================================================== */
+.lesson-banner {
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--lesson-color, #5145e5) 72%, #2e3344) 0%,
+    color-mix(in srgb, var(--lesson-color, #5145e5) 48%, #232837) 100%
+  );
+  padding: 2.2rem 2.5rem; border-radius: 14px 14px 0 0;
+  box-shadow: 0 6px 20px rgba(31, 28, 22, 0.22);
+  text-align: center; color: #fff;
+}
+.lesson-banner h1 { margin: 0; font-size: 1.9rem; font-weight: 700; letter-spacing: 0.5px; color: #fff !important; }
+.lesson-banner p { margin: 0.6rem 0 0; font-size: 1.05rem; font-weight: 500; color: color-mix(in srgb, #fff 82%, var(--lesson-color, #5145e5)); }
+
+.lesson-body {
+  max-width: 780px; margin: 0 auto; background: #fffefb; border-radius: 12px;
+  padding: 2.5rem 2rem; color: #4a5160; box-shadow: 0 4px 14px rgba(60, 58, 52, 0.08);
+  counter-reset: lesson-part;
+}
+.lesson-body.prose, .lesson-body.content-area { line-height: 1.8; font-size: 1.05rem; color: #4a5160; }
+.lesson-body strong { color: #2f3646; }
+.lesson-body em { color: #6b7280; }
+.lesson-body p { margin-bottom: 1.1rem; }
+.lesson-body h1 { color: #2f3646; font-size: 1.9rem; }
+.lesson-body h2, .lesson-body .course-section h2 { color: color-mix(in srgb, var(--lesson-color, #5145e5) 78%, #333a4a); }
+.lesson-body h2::after, .lesson-body .course-section h2::after {
+  background: linear-gradient(to right, var(--lesson-color, #5145e5), transparent); opacity: 0.25;
+}
+.lesson-body h3, .lesson-body .course-section h3 { color: color-mix(in srgb, var(--lesson-color, #5145e5) 78%, #333a4a); }
+.lesson-body h4 { color: #2f3646; }
+.lesson-body ul, .lesson-body ol { color: #4f5768; }
+.lesson-body a { color: var(--primary); }
+.lesson-body blockquote { border-left: 4px solid #d8d3c6; background: #faf8f2; border-radius: 0 10px 10px 0; padding: 0.9rem 1.1rem; color: #6b7280; }
+.lesson-body code:not([class*="language-"]) { background: #f1efe8; color: #6b4fa0; border-color: #e0dccf; }
+.lesson-body pre { background: #f6f4ee; border-color: #e2ded2; }
+.lesson-body pre code { color: #3a4150; }
+.lesson-body table { color: #40485a; }
+.lesson-body th, .lesson-body td { border-color: #dcd8cd; }
+.lesson-body th { background: #f2f0ea; color: #3a4150; }
+
+/* Métadonnées & puces de leçon */
+.lesson-meta { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0 0; }
+.chip {
+  display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.3rem 0.8rem;
+  border-radius: 999px; background: #fffefb; border: 1px solid #e2ded2; color: #5a6170;
+  font-size: 0.8rem; text-decoration: none; transition: transform 0.2s, border-color 0.2s;
+}
+.chip:hover, a.chip:hover { color: #2f3646; border-color: var(--chip-color, #5145e5); transform: translateY(-1px); }
+.related-buttons { display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: center; margin: 1.5rem 0 0.5rem; }
+.lesson-btn {
+  display: inline-flex; align-items: center; gap: 0.45rem; padding: 0.65rem 1.6rem;
+  border-radius: 8px; background: #4a9d4e; color: #fff !important; font-weight: 600;
+  text-decoration: none !important; box-shadow: 0 3px 10px rgba(74, 157, 78, 0.28);
+  transition: transform 0.2s, box-shadow 0.2s, background 0.2s;
+}
+.lesson-btn:hover { background: #3f8a44; transform: translateY(-2px); box-shadow: 0 8px 22px rgba(74, 157, 78, 0.32); }
+
+/* ==========================================================================
+   7. Parties « dyrassa » & bloc « Synthèse »
+   ========================================================================== */
+.dyrassa-part {
+  counter-increment: lesson-part;
+  background: #fffefb; border-top: 5px solid var(--part-accent, #5145e5);
+  border-radius: 10px; box-shadow: 0 4px 14px rgba(60, 58, 52, 0.06);
+  padding: 2.25rem 2.5rem 1.75rem; margin: 2.5rem 0; color: #40485a;
+}
+.dyrassa-part .part-badge {
+  display: inline-flex; align-items: center; justify-content: center; flex: none;
+  width: 40px; height: 40px; border-radius: 50%;
+  background: var(--part-accent, #5145e5); color: #fff; font-weight: 700; font-size: 1rem; margin-right: 14px;
+}
+.dyrassa-part .part-badge::before { content: counter(lesson-part, upper-roman); }
+.lesson-body .dyrassa-part h2 {
+  display: flex; align-items: center; gap: 0.5rem; margin: 0 0 1rem;
+  font-size: 1.5rem; font-weight: 600; color: color-mix(in srgb, var(--part-accent, #5145e5) 80%, #333a4a);
+}
+.lesson-body .dyrassa-part h2::after { display: none; }
+
+.lesson-recap {
+  background: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%);
+  border-radius: 12px; padding: 2.25rem 2.5rem 1.75rem; margin: 2.5rem 0; color: #fff;
+}
+.lesson-body .lesson-recap h2 { display: block; margin: 0 0 1rem; font-size: 1.5rem; font-weight: 600; color: #fff; }
+.lesson-body .lesson-recap h2::after { display: none; }
+.lesson-recap p, .lesson-recap ul, .lesson-recap ol, .lesson-recap li { color: #dbe4ee; }
+.lesson-recap strong { color: #fff; }
+
+/* ==========================================================================
+   8. Utilitaires de contenu (équations, listes, tableaux math, sommaire…)
+   ========================================================================== */
+.equation-block {
+  background: #f6f3ec; padding: 1rem 1.25rem; border-radius: 8px; text-align: center;
+  margin: 1.5rem 0; border: 1px solid #ece8de; color: #3a4150; overflow-x: auto;
+}
+.lesson-body .equation-block { padding: 12px 16px; }
+.highlight {
+  background: linear-gradient(120deg, rgba(81, 69, 229, 0.16) 0%, rgba(81, 69, 229, 0.16) 100%);
+  background-repeat: no-repeat; background-size: 100% 0.35em; background-position: 0 88%; font-weight: 600;
+}
+.lesson-body .highlight { color: #40485a; }
+.concept-list { list-style: none; margin-bottom: 2rem; padding: 0; }
+.concept-list li { margin-bottom: 0.75rem; position: relative; padding-left: 1.75rem; color: #4f5768; }
+.concept-list li::before { content: "✦"; position: absolute; left: 0; color: var(--primary); }
+.formula-inline { font-family: "Georgia", serif; font-style: italic; color: var(--primary); }
+
+.prose .text-center, .content-area .text-center { text-align: center; }
+.prose .text-right, .content-area .text-right { text-align: right; }
+.prose .qed, .content-area .qed { text-align: right; color: var(--text-muted); font-size: 0.9rem; }
+.prose .hint, .content-area .hint { margin-top: 1.5rem; color: var(--text-muted); font-style: italic; font-size: 0.95rem; }
+
+.mathjax-wrapper { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.lesson-body .mathjax-wrapper { margin: 1.5rem 0; }
+.mathjax-table { border-collapse: collapse; text-align: center; min-width: 600px; }
+.mathjax-table td, .mathjax-table th { border: 1px solid rgba(204, 204, 204, 0.4); padding: 10px; }
+.lesson-body .mathjax-table { background: #fffefb; margin: 0 auto; }
+.lesson-body .mathjax-table th, .lesson-body .mathjax-table td { border: 1px solid #000; padding: 10px; color: #40485a; }
+.lesson-body .mathjax-table th { background: #f6f4ee; color: #3a4150; }
+
+#tocList a {
+  display: block; padding: 0.375rem 0.75rem; border-radius: 0.5rem; font-size: 0.85rem;
+  color: #6b7280; text-decoration: none; transition: all 0.2s; border-left: 2px solid transparent;
+}
+#tocList a:hover { color: #3a4150; background: #f2f0ea; }
+#tocList a.active { color: var(--primary); background: rgba(81, 69, 229, 0.1); border-left-color: var(--primary); font-weight: 500; }
+
+/* ==========================================================================
+   9. Répertoire « Cours exercices contrôles »
+   ========================================================================== */
+.course-directory {
+  background: #fffefb; border: 1px solid var(--glass-border); border-radius: 18px;
+  box-shadow: 0 8px 28px -14px rgba(60, 58, 52, 0.16); overflow: hidden; max-width: 1000px; margin: 0 auto;
+}
+.dir-hero { background: linear-gradient(135deg, #7a1d1d 0%, #a12a2a 100%); color: #fff; text-align: center; padding: 2.5rem 1.5rem; }
+.dir-hero .dir-hero-emoji { display: block; font-size: 2.2rem; line-height: 1; margin-bottom: 0.5rem; }
+.dir-hero h1 { margin: 0; font-size: 1.9rem; font-weight: 800; letter-spacing: 0.2px; color: #fff; }
+.dir-hero p { margin: 0.6rem auto 0; max-width: 620px; font-size: 1rem; font-weight: 500; opacity: 0.92; }
+.dir-body { padding: 1.75rem; }
+.dir-level { margin-bottom: 2rem; border: 2px solid #f0d8d6; border-radius: 14px; overflow: hidden; background: #fffefb; }
+.dir-level:last-child { margin-bottom: 0; }
+.dir-bar { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; background: #8c2a2a; color: #fff; padding: 0.8rem 1.25rem; font-weight: 700; font-size: 1.1rem; }
+.dir-bar .dir-count { font-size: 0.78rem; font-weight: 600; opacity: 0.9; white-space: nowrap; }
+.dir-subject { display: block; margin: 1rem 1.25rem; border: 1px solid #e7e4dc; border-radius: 10px; background: #faf8f3; padding: 0.9rem 1.15rem; }
+.dir-subject summary { cursor: pointer; font-weight: 700; font-size: 1.05rem; color: var(--dir-accent, #5145e5); list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.dir-subject summary::-webkit-details-marker { display: none; }
+.dir-subject summary::before { content: "▾"; font-size: 0.8em; opacity: 0.75; margin-right: 0.4rem; }
+.dir-subject:not([open]) summary::before { content: "▸"; }
+.dir-subject .dir-count-note { font-size: 0.8rem; font-weight: 600; opacity: 0.75; }
+.dir-rows { margin-top: 0.9rem; display: flex; flex-direction: column; gap: 0.55rem; }
+.dir-row { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.65rem 0.9rem; background: #f8f6f0; border-left: 4px solid var(--dir-accent, #5145e5); border-radius: 6px; color: #3a4150; text-decoration: none; font-weight: 600; transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease; }
+.dir-row:hover { transform: translateX(3px); background: #f5f2ea; box-shadow: 0 4px 12px rgba(60, 58, 52, 0.08); }
+.dir-row-title { line-height: 1.35; }
+.dir-row-meta { display: flex; align-items: center; gap: 0.6rem; font-size: 0.78rem; font-weight: 500; color: #8a8591; white-space: nowrap; }
+.dir-row-status { padding: 0.15rem 0.55rem; border-radius: 999px; background: #eee0d8; color: #8a5a3c; font-size: 0.72rem; }
+.dir-row .dir-row-author, .dir-row .dir-row-author span { font-size: 0.78rem; color: #8a8591; }
+.dir-empty { padding: 2rem 1.5rem; text-align: center; color: var(--text-muted); }
+
+/* ==========================================================================
+   10. Responsive & impression
+   ========================================================================== */
+@media (max-width: 768px) {
+  .content-box { padding: 1.25rem; margin: 1.25rem 0; }
+  .course-intro { padding: 1.25rem; }
+  .lesson-banner { padding: 1.5rem 1.25rem; }
+  .lesson-banner h1 { font-size: 1.4rem; }
+  .lesson-body { padding: 1.5rem 1.125rem; border-radius: 10px; }
+}
+@media (max-width: 640px) {
+  .lesson-body .content-box { padding: 1.25rem; margin: 1.25rem 0; }
+  .dyrassa-part { padding: 1.5rem 1.25rem 1.1rem; margin: 1.75rem 0; }
+  .lesson-body .dyrassa-part h2 { font-size: 1.25rem; }
+  .lesson-recap { padding: 1.5rem 1.25rem; }
+  .dir-hero { padding: 1.75rem 1.25rem; }
+  .dir-hero h1 { font-size: 1.45rem; }
+  .dir-body { padding: 1rem; }
+  .dir-subject { margin: 0.75rem 0.9rem; }
+  .dir-row { flex-direction: column; align-items: flex-start; gap: 0.25rem; }
+  .dir-row-meta { white-space: normal; }
+}
+@media print {
+  body { background: white !important; color: black !important; }
+  .prose, .content-area { color: #1a1a2e !important; }
+  .scroll-progress, .no-print { display: none !important; }
+}

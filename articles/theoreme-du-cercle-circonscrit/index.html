@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Théorème Du Cercle Circonscrit" />
+    <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg" />
+    <title>Théorème Du Cercle Circonscrit — Courses</title>
+    <link rel="stylesheet" href="../../assets/vendor/fonts/outfit.css" />
+    <link rel="stylesheet" href="../../assets/css/bootstrap-icons.css" />
+    <link rel="stylesheet" href="../../assets/css/content.css" />
+    <link rel="stylesheet" href="../../assets/css/app.css" />
+    <link rel="stylesheet" href="../../assets/vendor/katex/katex.min.css" />
+    <script defer src="../../assets/vendor/katex/katex.min.js"></script>
+    <script defer src="../../assets/vendor/katex/contrib/auto-render.min.js"></script>
+    <script defer src="../../assets/js/katex-macros.js"></script>
+    <script defer src="../../assets/js/page.js"></script>
+  </head>
+  <body>
+    <div class="scroll-progress"></div>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a href="../../index.html" class="brand">
+          <span class="brand__mark"><i class="bi bi-mortarboard-fill"></i></span>
+          <span>Courses<span class="brand__tag">Cours &amp; articles</span></span>
+        </a>
+        <nav class="nav" aria-label="Navigation principale">
+          <a href="../../index.html" class="nav__link">Accueil</a>
+          <a href="../../cours/index.html" class="nav__link">Cours</a>
+          <a href="../../articles/index.html" class="nav__link is-active">Articles</a>
+        </nav>
+        <div class="topbar__tools">
+          <button type="button" class="icon-btn mobile-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+            <i class="bi bi-list"></i>
+          </button>
+        </div>
+      </div>
+      <div class="mobile-nav">
+        <div class="container">
+          <div style="margin-top: 0.75rem">
+            <a href="../../index.html" class="nav__link">Accueil</a>
+            <a href="../../cours/index.html" class="nav__link">Cours</a>
+            <a href="../../articles/index.html" class="nav__link is-active">Articles</a>
+          </div>
+        </div>
+      </div>
+    </header>
+    <main class="container page">
+      <nav class="breadcrumbs" aria-label="Fil d'Ariane"><a href="../../index.html">Accueil</a><i class="bi bi-chevron-right" style="font-size: 0.65rem"></i><a href="../../articles/index.html">Articles</a><i class="bi bi-chevron-right" style="font-size: 0.65rem"></i><span aria-current="page">Théorème Du Cercle Circonscrit</span></nav>
+
+      <header class="lesson-hero">
+        <div class="lesson-hero__kicker">
+          <span class="pill pill--success">Publié</span>
+          <span class="pill"><i class="bi bi-clock"></i> 1 min de lecture</span>
+          
+        </div>
+        <h1>Théorème Du Cercle Circonscrit</h1>
+        <div class="lesson-hero__foot">
+          <span class="author"><span>Par <strong>mohamed</strong></span></span>
+          <span class="meta"><i class="bi bi-calendar3"></i> Mis à jour le 15/11/2026</span>
+        </div>
+      </header>
+
+      <div class="stack" style="gap: 1.25rem; margin-top: 1.25rem">
+        <article class="reading-card">
+          <div class="prose content-area lesson-body"><section class="course-intro">
+  <p class="text-2xl font-bold underline">Objectifs :</p>
+</section>
+
+<section class="course-section">
+  <div class="content-box theorem-box">
+<center class="p-5"><img src="../../uploads/loi-sinus.png" width="50%" /></center>
+
+    <p>
+Soit $ABC$ un triange où :<br>
+$\rightarrow a, b$ et $c$ sont les côtés du triangle .<br>
+$\rightarrow S$ est l'aire du triangle .<br>
+$\rightarrow R$ est le rayon du cercle circonscrit du triangle .<br>
+</p>
+<p>
+On a :
+<centre>
+$
+\qquad
+\begin{cases}
+& S = \dfrac{a \times b \times c}{4R} \\\\
+& R = \dfrac{a \times b \times c}{4 \times S}
+\end{cases}
+$
+</center>
+</p>
+  </div>
+</section>
+<section class="course-section">
+  <div class="content-box proof-box">
+<p>
+$1.\;$ Loi des sinus : $ \quad\dfrac{a}{\sin\widehat A} = \dfrac{b}{\sin\widehat B} = \dfrac{c}{\sin\widehat C} = 2R \quad$ (Voir la preuve <a href="../../articles/loi-des-sinus/index.html">ici</a>)
+</p><p>
+$2.\;$ Formule de l’aire : $\quad S = \dfrac{1}{2} \times a \times b\sin\widehat C$<br>
+<center><img src="../../uploads/hauteur.png" width="40%" /></center>
+$
+\qquad
+\begin{cases}
+S = \dfrac{1}{2} \times a \times h \\
+h = b \times \sin\widehat C
+\end{cases}
+\quad\Longrightarrow\quad S = \dfrac{1}{2} \times a \times b\sin\widehat C
+$
+</p><p>
+$\rightarrow$ En combinant les deux, on tombe sur : $\quad\dfrac{abc}{4R}$
+</p>
+<p>$ \so \b{N} \quad \b{R} \quad \b{C} \quad \iff $</p>
+  </div>
+</section></div>
+          
+        </article>
+        
+      </div>
+    </main>
+  </body>
+</html>
